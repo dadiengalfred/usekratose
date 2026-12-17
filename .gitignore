@@ -11,4 +11,4 @@ target/
 *.log
 *.tsbuildinfo
 programs/**/target/
-config.bat
+.env
